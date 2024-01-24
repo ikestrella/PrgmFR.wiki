@@ -26,9 +26,10 @@ Los sistemas reactivos deben cumplir con los siguientes principios del Manifiest
 Los sistemas reactivos deben ser altamente responsivos y capaces de adaptarse de forma dinámica a los cambios en los flujos de datos y eventos que ocurren en tiempo real.
 
 ## **PATRÓN OBSERVER**
-Un observable es una secuencia de eventos que se pueden observar a medida que ocurren. Es el encargado de proporcionarnos datos.
 
 Un observer representa a los suscriptores a los eventos emitidos por los observables. Mediante los observers, se pueden obtener los diferentes cambios que los flujos de datos experimentan en un momento en particular, es decir, se observan los flujos de datos y sus cambios.
+
+* **Observable**: secuencia de eventos que se pueden observar a medida que ocurren. Es el encargado de proporcionarnos datos.
 
 ## **VENTAJAS**
 Los beneficios de la programación reactiva incluyen:
